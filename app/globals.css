@@ -79,6 +79,7 @@ body::before {
   outline: none;
   transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
   resize: none;
+  color-scheme: dark;
 }
 .batik-input::placeholder { color: rgba(245, 236, 215, 0.30); }
 .batik-input:focus {

@@ -23,7 +23,7 @@ export default function Home() {
         <p
           style={{
             fontSize: 13,
-            color: "rgba(245,236,215,0.50)",
+            color: "rgba(245,236,215,0.72)",
             marginTop: 8,
             fontStyle: "italic",
             letterSpacing: "0.04em",

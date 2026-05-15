@@ -94,7 +94,7 @@ export default function TaskCard({ task, justCompleted, onEdit, onDelete, onStat
           {...listeners}
           style={{
             cursor: isDragging ? "grabbing" : "grab",
-            color: "rgba(212,160,23,0.45)",
+            color: "rgba(212,160,23,0.75)",
             fontSize: 17,
             lineHeight: 1,
             userSelect: "none",
@@ -129,7 +129,7 @@ export default function TaskCard({ task, justCompleted, onEdit, onDelete, onStat
           <span
             style={{
               fontSize: 10,
-              color: dateInfo.overdue ? "#E07040" : "rgba(245,236,215,0.45)",
+              color: dateInfo.overdue ? "#E07040" : "rgba(245,236,215,0.75)",
               fontStyle: "italic",
               fontWeight: dateInfo.overdue ? 700 : 400,
             }}
@@ -159,7 +159,7 @@ export default function TaskCard({ task, justCompleted, onEdit, onDelete, onStat
         <p
           style={{
             fontSize: 12,
-            color: "rgba(245,236,215,0.52)",
+            color: "rgba(245,236,215,0.75)",
             margin: 0,
             lineHeight: 1.55,
             display: "-webkit-box",
@@ -209,7 +209,7 @@ const arrowBtn: React.CSSProperties = {
   fontSize: 17,
   lineHeight: "24px",
   textAlign: "center",
-  color: "rgba(245,236,215,0.65)",
+  color: "rgba(245,236,215,0.88)",
   padding: 0,
 };
 

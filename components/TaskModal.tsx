@@ -25,7 +25,7 @@ const labelStyle: React.CSSProperties = {
   fontSize: 10,
   fontWeight: 700,
   letterSpacing: "0.14em",
-  color: "rgba(245,236,215,0.45)",
+  color: "rgba(245,236,215,0.75)",
   marginBottom: 6,
   textTransform: "uppercase",
 };
@@ -211,7 +211,7 @@ export default function TaskModal({ open, task, defaultStatus, onClose, onSave }
                   background: "rgba(245,236,215,0.06)",
                   border: "1px solid rgba(245,236,215,0.15)",
                   borderRadius: 10,
-                  color: "rgba(245,236,215,0.65)",
+                  color: "rgba(245,236,215,0.88)",
                   cursor: "pointer",
                   fontSize: 14,
                   fontWeight: 600,

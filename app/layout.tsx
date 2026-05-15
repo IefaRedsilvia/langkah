@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div
                 style={{
                   fontSize: 8,
-                  color: "rgba(212,160,23,0.60)",
+                  color: "rgba(212,160,23,0.88)",
                   letterSpacing: "0.22em",
                   marginTop: 3,
                   fontWeight: 600,

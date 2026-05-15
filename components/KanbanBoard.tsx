@@ -236,19 +236,19 @@ export default function KanbanBoard({ initialTasks }: KanbanBoardProps) {
               gap: 24,
               marginBottom: 28,
               fontSize: 12,
-              color: "rgba(245,236,215,0.45)",
+              color: "rgba(245,236,215,0.72)",
             }}
           >
             <span>
               <strong style={{ color: "#F5ECD7" }}>{tasks.length}</strong> tugas
             </span>
-            <span style={{ color: "rgba(245,236,215,0.20)" }}>·</span>
+            <span style={{ color: "rgba(245,236,215,0.40)" }}>·</span>
             <span>
               <strong style={{ color: "#4DB87A" }}>{done}</strong> selesai
             </span>
             {overdue > 0 && (
               <>
-                <span style={{ color: "rgba(245,236,215,0.20)" }}>·</span>
+                <span style={{ color: "rgba(245,236,215,0.40)" }}>·</span>
                 <span>
                   <strong style={{ color: "#E07040" }}>{overdue}</strong> tertunggak
                 </span>
@@ -329,7 +329,7 @@ export default function KanbanBoard({ initialTasks }: KanbanBoardProps) {
                     <div
                       style={{
                         textAlign: "center",
-                        color: "rgba(245,236,215,0.20)",
+                        color: "rgba(245,236,215,0.48)",
                         fontSize: 12,
                         fontStyle: "italic",
                         padding: "28px 0",
@@ -360,7 +360,7 @@ export default function KanbanBoard({ initialTasks }: KanbanBoardProps) {
                       background: "rgba(212,160,23,0.07)",
                       border: "1px dashed rgba(212,160,23,0.30)",
                       borderRadius: 10,
-                      color: "rgba(245,236,215,0.50)",
+                      color: "rgba(245,236,215,0.78)",
                       cursor: "pointer",
                       fontSize: 13,
                       fontWeight: 700,

@@ -83,7 +83,7 @@ export default function DeleteConfirm({ task, onConfirm, onCancel }: Props) {
           <p
             style={{
               fontSize: 13,
-              color: "rgba(245,236,215,0.55)",
+              color: "rgba(245,236,215,0.78)",
               margin: "0 0 26px",
               lineHeight: 1.6,
             }}
@@ -105,7 +105,7 @@ export default function DeleteConfirm({ task, onConfirm, onCancel }: Props) {
                 background: "rgba(245,236,215,0.06)",
                 border: "1px solid rgba(245,236,215,0.15)",
                 borderRadius: 10,
-                color: "rgba(245,236,215,0.70)",
+                color: "rgba(245,236,215,0.88)",
                 cursor: "pointer",
                 fontSize: 14,
                 fontWeight: 600,
